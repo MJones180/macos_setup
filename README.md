@@ -35,6 +35,7 @@
         - `fastfetch`
         - `fzf`
         - `lazygit`
+        - `node`
         - `parallel`
         - `ruff`
         - `the_silver_searcher`
