@@ -16,9 +16,9 @@ All commands below should be run locally on your mac:
 
     cd ~/.ssh
 
-2. Generate an RSA SSH key (run locally from terminal on your mac):
+2. Generate an ECC SSH key (run locally from terminal on your mac):
 
-    ssh-keygen -t rsa -b 4096 -a 100
+    ssh-keygen -t ed25519 -a 100
 
     Choose a filename that will identify what this key will be used for, this will be referred to as <filename>.
 
