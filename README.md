@@ -28,7 +28,6 @@
     - Microsoft Outlook
     - Nord Pass (`https://nordpass.com/download/macos/`)
     - Nord VPN (`https://nordvpn.com/download/mac/`)
-    - Twos app
 5. Install `brew` (`https://brew.sh`), then install:
     - Formulae:
         - `clang-format` (If this doesn't work, then do `sudo apt install clang-format`)
