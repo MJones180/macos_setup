@@ -41,10 +41,10 @@
         - `tree`
         - `vim`
     - Casks:
-        - `betterdisplay`
         - `claude`
         - `ghostty`
         - `mactex` (`TeX` support)
+        - `monitorcontrol`
         - `skim`
         - `xquartz`
         - `zotero`
